@@ -62,4 +62,4 @@ Veri silme talepleriniz veya sorularınız için aşağıdaki iletişim e-posta 
 
 Bu Gizlilik Politikası ile ilgili herhangi bir sorunuz veya talebiniz olması durumunda bizimle iletişime geçebilirsiniz:
 
-✉️ **E-posta:** destek@geliboluyemek.com *(veya kendi e-posta adresiniz)*
+✉️ **E-posta:** dyuta6@gmail.com 
